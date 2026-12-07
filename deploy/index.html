@@ -9,6 +9,129 @@
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
 <link rel="shortcut icon" href="favicon.ico">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<meta name="description" content="Ilia Nizaev — hands-on e-commerce and marketplace consultant. I help founders launch and scale products from $0 to $1M a year, with a focus on the US market: Amazon, TikTok Shop, Shopify. Case studies with real numbers.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://nizaev.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ilia Nizaev">
+<meta property="og:title" content="Ilia Nizaev — E-commerce, Marketplace &amp; Growth Consultant">
+<meta property="og:description" content="Launch and scale e-commerce products from $0 to $1M a year — Amazon, TikTok Shop, Shopify, US market entry. Case studies with real numbers.">
+<meta property="og:url" content="https://nizaev.com/">
+<meta property="og:image" content="https://nizaev.com/assets/og/amazon-brand-growth-en.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="text/plain" title="LLM-friendly summary" href="llms.txt">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://nizaev.com/#person",
+   "name": "Ilia Nizaev",
+   "jobTitle": "Fractional Head of E-commerce",
+   "description": "E-commerce, marketplace and growth consultant helping founders take products from $0 to $1M a year, with a focus on the US market (Amazon, TikTok Shop, Shopify/DTC).",
+   "url": "https://nizaev.com/",
+   "image": "https://nizaev.com/assets/portrait.jpg",
+   "sameAs": [
+    "https://www.linkedin.com/in/nizzaev/",
+    "https://www.upwork.com/freelancers/nizzaev",
+    "https://t.me/ecomnizaev"
+   ],
+   "knowsAbout": [
+    "Amazon FBA",
+    "Marketplace operations",
+    "US market entry",
+    "TikTok Shop",
+    "Shopify",
+    "Product development",
+    "China sourcing",
+    "E-commerce financial planning"
+   ],
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Barcelona",
+    "addressCountry": "ES"
+   }
+  },
+  {
+   "@type": "ProfessionalService",
+   "@id": "https://nizaev.com/#service",
+   "name": "Ilia Nizaev — E-commerce & Marketplace Consulting",
+   "url": "https://nizaev.com/",
+   "founder": {
+    "@id": "https://nizaev.com/#person"
+   },
+   "areaServed": "Worldwide",
+   "makesOffer": [
+    {
+     "@type": "Offer",
+     "name": "30-minute consultation",
+     "price": "150",
+     "priceCurrency": "USD"
+    },
+    {
+     "@type": "Offer",
+     "name": "E-commerce growth audit",
+     "price": "800",
+     "priceCurrency": "EUR"
+    },
+    {
+     "@type": "Offer",
+     "name": "Scaling & entering the US market",
+     "price": "1600",
+     "priceCurrency": "EUR"
+    },
+    {
+     "@type": "Offer",
+     "name": "Full product launch — concept to live sales",
+     "price": "2990",
+     "priceCurrency": "EUR"
+    }
+   ]
+  },
+  {
+   "@type": "ItemList",
+   "name": "Case studies",
+   "url": "https://nizaev.com/cases/",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "url": "https://nizaev.com/cases/amazon-brand-growth.html",
+     "name": "Amazon Brand Growth: $156K to $1M Sales in 2 Years"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "url": "https://nizaev.com/cases/finance-fix-net-margin.html",
+     "name": "Finance Fix: Net Margin 9% to 12%"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "url": "https://nizaev.com/cases/trend-to-product-accessory-line.html",
+     "name": "Trend to Product: $70K/Month Accessory Line"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "url": "https://nizaev.com/cases/product-repositioning-all-season.html",
+     "name": "Product Repositioning: +270% Sales in 3 Months"
+    }
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://nizaev.com/#website",
+   "url": "https://nizaev.com/",
+   "name": "Ilia Nizaev",
+   "author": {
+    "@id": "https://nizaev.com/#person"
+   }
+  }
+ ]
+}
+</script>
 <meta name="theme-color" content="#E25A2B">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -425,6 +548,28 @@
   .foot-legal a:hover{color:var(--accent)}
   .foot-legal .sep{color:var(--muted);opacity:.6}
 
+  /* Case studies */
+  #cases{background:var(--bg-2)}
+  .case-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+  @media (max-width:780px){ .case-grid{grid-template-columns:1fr} }
+  .case-card{display:flex;flex-direction:column;background:var(--bg);border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:transform .2s, box-shadow .2s}
+  .case-card:hover{transform:translateY(-3px);box-shadow:0 28px 50px -30px rgba(40,20,10,.5)}
+  .case-card .img{display:block;aspect-ratio:16/9;overflow:hidden;background:var(--bg-3)}
+  .case-card .img img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+  .case-card:hover .img img{transform:scale(1.02)}
+  .case-card .body{padding:24px 26px 26px;display:flex;flex-direction:column;gap:12px;flex:1}
+  .case-card .ck{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:700}
+  .case-card h3{font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.08;margin:0;letter-spacing:-.005em}
+  .case-card h3 a:hover{color:var(--accent)}
+  .case-card p{margin:0;font-size:15px;color:var(--ink-2);line-height:1.55}
+  .case-card .chips{display:flex;flex-wrap:wrap;gap:6px}
+  .case-card .chips span{font-size:12px;font-weight:600;color:var(--ink-2);border:1px solid var(--line);border-radius:99px;padding:5px 11px;background:color-mix(in oklab, var(--bg-2) 60%, transparent)}
+  .case-card:nth-child(1) .chips span:first-child{border-color:var(--accent);color:var(--accent-deep)}
+  .case-card:nth-child(2) .chips span:first-child{border-color:var(--accent-2);color:var(--accent-2)}
+  .case-card:nth-child(3) .chips span:first-child{border-color:var(--accent-3);color:var(--accent-3)}
+  .case-card:nth-child(4) .chips span:first-child{border-color:var(--accent-deep);color:var(--accent-deep)}
+  .case-card .go{margin-top:auto;font-size:14px;font-weight:700;color:var(--accent);display:inline-flex;gap:6px}
+
   .hide{display:none !important}
 </style>
 </head>
@@ -440,6 +585,7 @@
       <a href="#about" data-i18n="nav.about">About</a>
       <a href="#expertise" data-i18n="nav.expertise">Expertise</a>
       <a href="#fit" data-i18n="nav.fit">Fit</a>
+      <a href="#cases" data-i18n="nav.cases">Cases</a>
       <a href="#services" data-i18n="nav.services">Services</a>
       <a href="#process" data-i18n="nav.process">Process</a>
       <a href="#contact" data-i18n="nav.contact">Contact</a>
@@ -614,11 +760,68 @@
   </div>
 </section>
 
+<!-- CASE STUDIES -->
+<section class="section" id="cases">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="sec-num">04</div>
+      <div>
+        <div class="sec-kicker" data-i18n="cases.kicker">Case studies</div>
+        <h2 class="sec-title" data-i18n-html="cases.title">Real projects, <em>real numbers.</em></h2>
+      </div>
+    </div>
+    <p class="fit-lead" style="margin:0 0 40px" data-i18n="cases.lead">Four projects from my Upwork portfolio — what was broken, what I changed and the measured result. Each case opens as a full story with the original slides.</p>
+    <div class="case-grid">
+      <article class="case-card">
+        <a class="img" href="cases/amazon-brand-growth.html" data-i18n-attr="href|case.1.href" tabindex="-1" aria-hidden="true"><img src="assets/cases-thumbs/amazon-brand-growth-en.webp" data-i18n-attr="src|case.1.img" width="960" height="540" alt="Amazon Brand Growth: $156K to $1M Sales in 2 Years — case study cover" loading="lazy" decoding="async"></a>
+        <div class="body">
+          <div class="ck" data-i18n="case.1.k">Amazon · 2 years</div>
+          <h3><a href="cases/amazon-brand-growth.html" data-i18n="case.1.t" data-i18n-attr="href|case.1.href">Amazon Brand Growth: $156K to $1M Sales in 2 Years</a></h3>
+          <div class="chips"><span data-i18n="case.1.c1">$156K → $1M sales</span><span data-i18n="case.1.c2">Weakest month $3K → $51K</span><span data-i18n="case.1.c3">Returns ≈2%</span></div>
+          <p data-i18n="case.1.d">A seasonal accessories brand on Amazon was stuck at about $156K a year. With a finance specialist and a project manager, I rebuilt how the business plans: a seasonality map from search data, seven short-season sectors, one model for sales, P&amp;L and cash, price steps that prevent stock-outs, customer interviews and trend scoring.</p>
+          <a class="go" href="cases/amazon-brand-growth.html" data-i18n-attr="href|case.1.href"><span data-i18n="cases.read">Read the case</span> <span class="arr">→</span></a>
+        </div>
+      </article>
+      <article class="case-card">
+        <a class="img" href="cases/finance-fix-net-margin.html" data-i18n-attr="href|case.2.href" tabindex="-1" aria-hidden="true"><img src="assets/cases-thumbs/finance-fix-net-margin-en.webp" data-i18n-attr="src|case.2.img" width="960" height="540" alt="Finance Fix: Net Margin 9% to 12% — case study cover" loading="lazy" decoding="async"></a>
+        <div class="body">
+          <div class="ck" data-i18n="case.2.k">Finance · 8 months</div>
+          <h3><a href="cases/finance-fix-net-margin.html" data-i18n="case.2.t" data-i18n-attr="href|case.2.href">Finance Fix: Net Margin 9% to 12%</a></h3>
+          <div class="chips"><span data-i18n="case.2.c1">Net margin 9% → 12%</span><span data-i18n="case.2.c2">Net profit +$66K</span><span data-i18n="case.2.c3">$130K working capital freed</span></div>
+          <p data-i18n="case.2.d">A $1.7M seasonal apparel brand (Amazon, own website, TikTok Shop) kept missing sales plans and ending seasons with leftover stock. The cause was financial: irregular accounting and cash gaps meant late supplier payments, late stock, lost ranking and higher ad spend. We set up cash-flow control, a payment calendar and new 50/25/25 supplier terms.</p>
+          <a class="go" href="cases/finance-fix-net-margin.html" data-i18n-attr="href|case.2.href"><span data-i18n="cases.read">Read the case</span> <span class="arr">→</span></a>
+        </div>
+      </article>
+      <article class="case-card">
+        <a class="img" href="cases/trend-to-product-accessory-line.html" data-i18n-attr="href|case.3.href" tabindex="-1" aria-hidden="true"><img src="assets/cases-thumbs/trend-to-product-accessory-line-en.webp" data-i18n-attr="src|case.3.img" width="960" height="540" alt="Trend to Product: $70K/Month Accessory Line — case study cover" loading="lazy" decoding="async"></a>
+        <div class="body">
+          <div class="ck" data-i18n="case.3.k">Product · 6 months</div>
+          <h3><a href="cases/trend-to-product-accessory-line.html" data-i18n="case.3.t" data-i18n-attr="href|case.3.href">Trend to Product: $70K/Month Accessory Line</a></h3>
+          <div class="chips"><span data-i18n="case.3.c1">$70K/month in 6 months</span><span data-i18n="case.3.c2">CPC $4 → $0.20</span><span data-i18n="case.3.c3">Prototype in 3 weeks</span></div>
+          <p data-i18n="case.3.d">I spotted the dark/light academia trend on the runways and confirmed it with fashion reports, Google Trends, Amazon keyword data and Pinterest. Top sellers had sold about $4M of trend blouses, but no one sold matching accessories. We built a sock collection: prototype in 3 weeks, factory QC, first marketplace shipment by month 2.</p>
+          <a class="go" href="cases/trend-to-product-accessory-line.html" data-i18n-attr="href|case.3.href"><span data-i18n="cases.read">Read the case</span> <span class="arr">→</span></a>
+        </div>
+      </article>
+      <article class="case-card">
+        <a class="img" href="cases/product-repositioning-all-season.html" data-i18n-attr="href|case.4.href" tabindex="-1" aria-hidden="true"><img src="assets/cases-thumbs/product-repositioning-all-season-en.webp" data-i18n-attr="src|case.4.img" width="960" height="540" alt="Product Repositioning: +270% Sales in 3 Months — case study cover" loading="lazy" decoding="async"></a>
+        <div class="body">
+          <div class="ck" data-i18n="case.4.k">Marketplaces · 3 months</div>
+          <h3><a href="cases/product-repositioning-all-season.html" data-i18n="case.4.t" data-i18n-attr="href|case.4.href">Product Repositioning: +270% Sales in 3 Months</a></h3>
+          <div class="chips"><span data-i18n="case.4.c1">+270% sales in 3 months</span><span data-i18n="case.4.c2">Season 3 → 11 months</span><span data-i18n="case.4.c3">Returns 38% → 7%</span></div>
+          <p data-i18n="case.4.d">A women&#x27;s beach cape that sold only 3 months a year. I repositioned it as an all-season product: a second listing in the housecoat category, new photo content, SEO, quality control, an extra size and gift-ready packaging.</p>
+          <a class="go" href="cases/product-repositioning-all-season.html" data-i18n-attr="href|case.4.href"><span data-i18n="cases.read">Read the case</span> <span class="arr">→</span></a>
+        </div>
+      </article>
+    </div>
+    <div style="margin-top:36px"><a class="cta ghost" href="cases/" data-i18n-attr="href|cases.href"><span data-i18n="cases.all">All case studies</span> <span class="arr">→</span></a></div>
+  </div>
+</section>
+
 <!-- SERVICES -->
 <section class="section" id="services">
   <div class="wrap">
     <div class="section-head">
-      <div class="sec-num">04</div>
+      <div class="sec-num">05</div>
       <div>
         <div class="sec-kicker" data-i18n="svc.kicker">Services &amp; pricing</div>
         <h2 class="sec-title" data-i18n-html="svc.title">Four ways to work together — <em>from a single call to a full launch.</em></h2>
@@ -709,7 +912,7 @@
   <div class="proc-grid-bg"></div>
   <div class="wrap" style="position:relative;z-index:3">
     <div class="section-head">
-      <div class="sec-num">05</div>
+      <div class="sec-num">06</div>
       <div>
         <div class="sec-kicker" data-i18n="proc.kicker">How we work</div>
         <h2 class="sec-title" data-i18n-html="proc.title">From the first call <em>to metrics growth.</em></h2>
@@ -762,7 +965,7 @@
 <section class="section" id="contact">
   <div class="wrap">
     <div class="section-head">
-      <div class="sec-num">06</div>
+      <div class="sec-num">07</div>
       <div>
         <div class="sec-kicker" data-i18n="contact.kicker">Contact</div>
         <h2 class="sec-title" data-i18n="contact.title">Tell me about your business.</h2>
@@ -843,6 +1046,7 @@
       </div>
       <div>
         <h4 data-i18n="foot.work">Work with me</h4>
+        <a href="cases/" data-i18n="foot.cases" data-i18n-attr="href|cases.href">Case studies</a>
         <a href="#services" data-i18n="foot.svc1">30-min consultation</a>
         <a href="#services" data-i18n="foot.svc2">Growth audit</a>
         <a href="#services" data-i18n="foot.svc3">Scaling to US</a>
@@ -859,6 +1063,7 @@
         <h4 data-i18n="foot.contact">Contact</h4>
         <a href="mailto:nizzaev@gmail.com">nizzaev@gmail.com</a>
         <a href="https://www.linkedin.com/in/nizzaev/" target="_blank" rel="noopener" data-i18n="foot.linkedin">LinkedIn</a>
+        <a href="https://www.upwork.com/freelancers/nizzaev" target="_blank" rel="noopener me">Upwork</a>
         <a href="https://t.me/ecomnizaev" target="_blank" rel="noopener" data-i18n="foot.instagram">Telegram</a>
       </div>
     </div>

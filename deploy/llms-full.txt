@@ -1,0 +1,380 @@
+# Ilia Nizaev — e-commerce case studies (full text)
+
+Source: https://nizaev.com/cases/ · also in Spanish (https://nizaev.com/es/cases/) and Russian (https://nizaev.com/ru/cases/) · Author: Ilia Nizaev, Fractional Head of E-commerce · Contact: https://nizaev.com/#contact
+
+## Amazon Brand Growth: $156K to $1M Sales in 2 Years
+
+URL: https://nizaev.com/cases/amazon-brand-growth.html
+
+A seasonal accessories brand on Amazon was stuck at about $156K a year. As head of e-commerce, with a finance specialist and a project manager, I rebuilt how the business plans: a seasonality map from search data, seven short-season sectors, one model for sales, P&L and cash, price steps that prevent stock-outs, customer interviews and a trend scoring system. Result: $156K to $1.0M annual sales in two years, weakest month up from $3K to $51K, returns steady at about 2%.
+
+### How I took a seasonal accessories brand from $156K to $1M a year (Portfolio · Amazon brand growth)
+I led e-commerce for two years with a finance specialist and a project manager. No magic. Mostly spreadsheets and a very patient supplier.
+Ilia Nizaev · Fractional Head of E-commerce
+Annual sales
+$156K
+↓ $1M
+in two years
+
+### Nine problems, three families (What we found at the door)
+Demand
+- Seasonality coefficient of 11. Winter sales almost stopped.
+- No sales plan: order what we ordered last year.
+- New items picked by gut feeling.
+Money
+- No payment calendar, cash flow or balance sheet.
+- P&L built by hand, with errors, not synced with sales.
+- Dividends whenever there was cash. Financial planning by vibes. Contractors felt it.
+Market
+- Frequent out-of-stocks and ranking drops.
+- No contact with marketplace customers. Review comments ignored.
+- A price war with cheaper suppliers, nothing to stand out with.
+Bonus: a 60-day production cycle, so every mistake took two months to fix.
+
+### Six moves, none of them magic (What I did)
+- 1 Season map
+Monthly search volume turned into a calendar: buy, promote, raise the price, sell off.
+- 2 Seven sectors
+Short-season products added, so something is always selling, even in winter.
+- 3 One plan
+Sales plan, P&L and cash calendar in one model. Dividends by schedule.
+- 4 Stock and price
+Price steps up when demand jumps. Out of stock is the one thing the ranking never forgives.
+- 5 Customers and trends
+12 customer interviews and a trend score for every item. A weather forecast for fashion, with a spreadsheet.
+- 6 Launches and speed
+28 launched, 4 flopped. Production cycle 60 to 47 days: one polite nudge every morning.
+Details and the proof are on the next slides.
+
+### See the season before it sees you (What I did · Seasonality analysis)
+[Image: Seasonality table: monthly Amazon search demand by key query, colour-coded for buying, pricing and sell-off. Query names are hidden.]
+What it is
+Monthly search volume for our key queries. Each row shows its own season and its peak.
+What the colours do
+Green: buy and promote. Yellow: raise the price. Orange: peak, sell 80% of stock. Blue: no stock.
+Why it matters
+Between the best and the weakest month, demand differs from 1.7 to 118 times, depending on the query. One plan for the whole year cannot work.
+
+### 28 new products in two years. 4 flopped. (The scoreboard)
+24
+worked 4
+did not. We kept the flops on the slide.
+
+### Year two filled the winter hole (The proof · monthly sales, same scale)
+Year before we joined Year one with us Year two with us
+Weakest month
+$3K → $10K → $51K
+Best month
+$38K → $100K → $119K
+Best vs weakest
+11× → 10× → 2.3×
+Labelled values are exact; other bars are read from the original chart.
+
+### Annual sales: $156K to $1M in two years (The results · three years side by side)
+Sales
+$156K → $421K → $1.0M
+2.7× in year one. The goal was 2×.
+Units sold
+5,970 → 15,763 → 33,352
+5.6× more orders to fulfil.
+Average sales price
+$26.11 → $26.70 → $30.06
++15% since we joined, and out of the price war.
+Return rate
+2.0% → 1.9% → 2.0%
+Volume grew, quality did not slip.
+Ads share of sales 18.2% → 19.1% → 17.6%
+Production cycle 60 → 47 days
+28 new products, 4 flops
+
+### The numbers, straight from Seller Central (Amazon Seller Central)
+| | Year before Jul 2023 – Jul 2024 | Year one Jul 2024 – Jul 2025 | Year two Jul 2025 – Jul 2026 |
+| Sales | $155,876 | $420,865 | $1,002,486 |
+| Units sold | 5,970 | 15,763 | 33,352 |
+| Units returned | 119 | 299 | 664 |
+| Average sales price | $26.11 | $26.70 | $30.06 |
+| Total Amazon charges | −$74,063 | −$213,016 | −$470,618 |
+| incl. Sponsored Products ads | −$28,369 | −$80,385 | −$176,542 |
+| incl. referral fee | −$22,680 | −$59,763 | −$147,184 |
+| incl. FBA fulfilment fees | −$20,732 | −$58,921 | −$132,214 |
+| Net proceeds | $78,962 | $199,432 | $513,534 |
+Net proceeds are after Amazon charges, before cost of goods.
+
+### The original reports, 12 months each (Amazon Seller Central)
+[Image: Seller Central report: Jul 2023 – Jul 2024]
+Year before · Jul 2023 – Jul 2024
+$155,876
+[Image: Seller Central report: Jul 2024 – Jul 2025]
+Year one · Jul 2024 – Jul 2025
+$420,865
+[Image: Seller Central report: Jul 2025 – Jul 2026]
+Year two · Jul 2025 – Jul 2026
+$1,002,486
+Click a report to open it full size.
+
+
+## Finance Fix: Net Margin 9% to 12%
+
+URL: https://nizaev.com/cases/finance-fix-net-margin.html
+
+A seasonal women's apparel brand ($1.7M revenue; Amazon, own website, TikTok Shop) kept missing sales plans and ending seasons with leftover stock. The cause was financial: irregular accounting and cash gaps led to late supplier payments, late stock, lost ranking and higher ad spend. In 8 months we set up financial accounting with cash-flow control and a payment calendar and agreed new supplier terms (50/25/25). Result: net margin 9% to 12%, net profit +$66K, ad spend share 19% to 12%, leftover stock -80%, $130K working capital freed.
+
+### How financial accounting lifted net margin by 3 points (Case study · Finance · 8 months)
+A seasonal women's apparel brand came with a sales problem. The real cause was in the numbers.
+Ilia Nizaev · Fractional Head of E-commerce
+Net margin
+9%
+↓ 12%
+net profit $153K → $220K
+
+### Missed plans and unsold stock (The request)
+Plan missed
+- The seasonal sales plan stopped being met.
+Stock left over
+- Too much unsold inventory after every season.
+Capital frozen
+- Warehouses full, cash tied up in goods.
+A brand with $1.7M annual revenue, selling on Amazon, its own website and TikTok Shop.
+The client's own diagnosis: “Maybe the product isn't needed anymore.”
+
+### One root problem, nine consequences (The real cause)
+- 1 Books kept irregularly, with errors
+- 2 Constant cash gaps, no cash-flow control
+- 3 Main supplier paid last, and late
+- 4 Supplier withdraws terms: prepayment only
+- 5 Stock funded last, arrives late for the season
+- 6 Ranking didn't build up by the season peak
+- 7 Fewer orders: shoppers can't find the product
+- 8 Ad spend rises, margin falls
+- 9 Leftover stock, frozen capital What the client saw is step 9. The cause sits at step 1. Frozen capital then starves the next season's purchases, and the loop repeats.
+
+### Demand was there. The product wasn't found. (The turning point)
+What the client thought
+“The product isn't needed anymore.”
+What was happening
+The stock arrived late, missed the ranking window and sank in marketplace search.
+
+### Three changes at the root (What we did)
+Real financial accounting
+- Regular books, cash-flow control.
+A payment calendar
+- Who to pay, how much, when to order.
+Supplier terms reset
+- From prepayment to deferred payment.
+New payment schedule: 50 / 25 / 25
+50%
+prepayment
+25%
+after shipment
+25%
+2 weeks after goods are received
+
+### Fix the root and the chain works for you (The chain, reversed)
+- 1 Cash flow under control, payment calendar in place
+- 2 Supplier paid on time, deferred payment back
+- 3 Each seasonal order placed on time
+- 4 Stock lands before the season peak
+- 5 Ranking builds up before the peak, less ad spend needed
+- 6 Fewer leftovers, cash freed, margin up Same business, same product. The order of events changed.
+
+### +3 points of net margin (The results · 8-month engagement)
+Net margin
+9% → 12%
+Net profit up $66K: $153K → $220K
+Ad spend share
+19% → 12%
+down 7 points
+−80% leftover stock vs last year
+$130K working capital freed
+Faster inventory turnover
+
+### It shows up in the P&L (The proof)
+Net profit · +$66K
+$153K → $220K
+Ad spend share
+19% → 12%
+Net margin · +3 points
+9% → 12%
+| Profit and loss statement, $ | 2024 plan | % | 2024 actual | % | 2025 plan | % | 2025 actual | % |
+| Revenue | 1,953,206 | 100% | 1,702,318 | 100% | 1,774,918 | 100% | 1,830,267 | 100% |
+| Returns | 116,694 | 6% | 134,249 | 8% | 117,736 | 7% | 127,116 | 7% |
+| Direct costs | 1,380,021 | 71% | 1,260,632 | 74% | 1,238,983 | 70% | 1,280,323 | 70% |
+| Gross profit | 573,185 | 29% | 441,686 | 26% | 535,935 | 30% | 549,944 | 30% |
+| General variable costs | 71,288 | 4% | 64,514 | 4% | 63,059 | 4% | 63,535 | 3% |
+| Total marginal profit | 501,897 | 26% | 377,172 | 22% | 472,876 | 27% | 486,409 | 27% |
+| Fixed expenses | 197,385 | 10% | 182,647 | 11% | 212,417 | 12% | 213,095 | 12% |
+| EBITDA | 304,512 | 16% | 194,525 | 11% | 260,459 | 15% | 273,314 | 15% |
+| Net profit | 242,393 | 12% | 153,412 | 9% | 208,908 | 12% | 219,508 | 12% |
+Detail lines are hidden; totals as in the client's P&L.
+
+### E-commerce is, in large part, a financial business. (The takeaway)
+Every unrecorded number starts a chain of consequences, sometimes all the way to bankruptcy.
+Financial accounting is the dashboard: our link to reality, in numbers and without illusions.
+
+
+## Trend to Product: $70K/Month Accessory Line
+
+URL: https://nizaev.com/cases/trend-to-product-accessory-line.html
+
+I spotted the dark/light academia trend on the runways and confirmed it with fashion reports, Google Trends, Amazon keyword data and Pinterest. Top sellers had sold about $4M of trend blouses, but no one was selling matching accessories. We developed a new sock collection: prototype in 3 weeks, factory quality check, first marketplace shipment by month 2. With the trend built into listings and ads, CPC fell from $4 to $0.20 in 3 weeks. The accessory line reached $70K in monthly sales within 6 months.
+
+### From a runway signal to a $70K/month accessory line (Case study · Product development)
+How the dark/light academia trend became a sock collection nobody else was selling.
+Ilia Nizaev · Fractional Head of E-commerce
+[Image: Grey ribbed dark academia socks with a blue checked ruffle cuff, worn with black heeled sandals]
+
+
+### Two questions, every season (The challenge)
+01 What do we order from suppliers this time?
+02 How do we end up with less dead stock than last time?
+Dead stock is money already spent, sitting unsold in a warehouse.
+
+### Every layer must agree (The method)
+| Horizon | Layer | Source |
+| 10 years | Megatrends | Sitra reports |
+| 12–18 months | Runways | Fashion reports |
+| ~1 year | Intent | Pinterest Trends |
+| Weeks | Interest | Google Trends |
+| Today | Money | Marketplace search |
+Inventory is funded only when all layers agree.
+
+### A runway signal, confirmed four ways (The signal)
+A fashion report flagged dark/light academia as a rising trend, and the same styling appeared on the runways.
+- Google Trends
+- Fashion reports
+- Marketplace keywords
+- Pinterest
+[Image: Runway look in the dark academia style: houndstooth jacket and long pleated skirt]
+
+### Interest stayed near its peak all through 2022 (Evidence · Google Trends)
+[Image: Google Trends chart, interest over time in 2022 for dark academia and light academia]
+Worldwide, 2022: “dark academia” (blue) averages about 5× “light academia” (red).
+
+### Marketplace demand on Amazon US (Evidence · Helium 10)
+[Image: Helium 10 keyword research summary for “dark academia” on Amazon US]
+1,983
+searches a month on Amazon US
+5,947
+related keywords
+373
+of them contain “socks”
+
+### Demand was proven. The shelf was empty. (The gap)
+$4M
+in dark academia blouses already sold by top sellers
+0
+sellers of accessories styled for the trend
+The hole in the market: socks designed for the trend.
+
+### A new sock, built for the trend (The product)
+Ribbed socks in grey, white and graphite with a blue checked ruffle cuff.
+Week 3
+Working prototype in hand
+Revisions
+Construction changes and a factory quality check
+Month 2
+First marketplace shipment
+[Image: The finished dark academia socks]
+
+### The trend went into the listing from day one (The launch)
+We wrote the trend into the product cards and metadata and started ads right away. Shoppers were already searching for it, so orders came immediately.
+Cost per click, 3 weeks
+$4.00 → $0.20
+A 95% drop in the cost of a click.
+
+### Customers and bloggers sold for us (Social proof)
+★★★★★ “These socks are way beyond my expectations. Soft, thin and stylish. Absolutely fire.”
+Olga, verified buyer · five-star review
+Real looks
+Five-star reviews with real outfits.
+Free traffic
+Blogger selections brought organic visits.
+
+### One trend. $70K a month. (The results)
+$70K
+monthly sales of the whole accessories collection within 6 months
+−95%
+cost per click, $4 to $0.20 in 3 weeks
+3 wks
+from project start to a prototype
+2 mo
+from project start to first shipment
+After the first product worked, we launched more products in the line.
+
+
+## Product Repositioning: +270% Sales in 3 Months
+
+URL: https://nizaev.com/cases/product-repositioning-all-season.html
+
+A women's beach cape that sold only 3 months a year. I repositioned it as an all-season product: a second listing in the housecoat category, new photo content, SEO, quality control, an extra size and gift-ready packaging. Results: +270% sales in 3 months, selling season 3 to 11 months, CTR 2.84% to 6.67%, CPC $7.37 to $0.56, returns 38% to 7%.
+
+### From a 3-month beach cape to an all-season bestseller (Case study · Women's apparel · Marketplaces)
+How we repositioned a product with weak marketplace sales: new concept, photo content, SEO, quality control and packaging.
+Ilia Nizaev · Fractional Head of E-commerce
++270%
+sales in 3 months 3 → 11
+months of selling season 38 → 7%
+return rate
+[Image: Model wearing the floral cape as a housecoat in a kitchen]
+
+
+### Where the sales were leaking (Step 1 · Diagnosis)
+The client came with a product that barely sold on marketplaces. Before changing anything, we measured it against the top competitors.
+Seasonality
+3 mo
+Beach capes sell only three months a year
+Photo content
+2.8%
+CTR vs 5.3% for competitors
+SEO
+421
+keywords only, low visibility in search
+Rating
+4.4
+vs 4.7 for competitors
+Packaging
+38%
+returns, product arrived wrinkled
+Each leak became a workstream: concept → photos → SEO → quality → packaging.
+
+### Same product, a bigger market (Step 2 · Concept)
+The core problem was a narrow niche. In their reviews, customers sent photos of themselves wearing the cape at home , so we duplicated the listing in the housecoat category with new content and SEO.
+- Selling season extended from 3 to 11 months
+- The second listing doubled sales right after launch
+- Entered a high-frequency category with a much larger demand
+[Image: The cape worn at home as a housecoat]
+
+### Let the product do the selling (Step 3 · Photo content)
+[Image: Before: a dark, distant street photo of the cape]
+Before
+[Image: After: bright photo where the cape fills the frame]
+After Before, the product was in shadow, took about 10% of the frame and the model showed herself, not the item. After: light, colour and setting — the product fills half the frame and nothing distracts from it.
+CTR 2.84% → 6.67%
+CPC $7.37 → $0.56
+Conversion 4.5% → 6.5%
+
+### Found by 3× more buyers (Product Repositioning: +270% Sales in 3 Months)
+Step 4 · SEO
+Relevant keywords
+421 → 1,220
+which tripled listing impressions
+Step 5 · Rating
+Oversized packaging, the product arrived wrinkled → Packaging redesigned Loose threads, belt sometimes missing → Pre-shipment inspection introduced One “oversize” that actually fit like an M → New size L added
+
+### Packaging as a growth lever (Step 6 · Packaging)
+[Image: Before: the cape shipped crumpled in a plastic zip-lock bag]
+Before
+[Image: After: branded gift tubes for the cape]
+After
+- A zip-lock bag was fine for shipping but looked poor as a gift and the item arrived wrinkled. A tube keeps it smooth and creates a wow effect : returns fell from 38% to 7% .
+- The gift-ready look opened the gift category , as large as housecoats: orders doubled .
+- Photogenic for review bloggers , which brought hype-driven sales.
+
+### +270% sales in three months (Result)
+3 → 11
+months of selling season 38 → 7%
+return rate 2.3×
+CTR, 2.84% → 6.67% $7.37 → $0.56
+cost per click 421 → 1,220
+search keywords
+
